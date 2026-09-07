@@ -1,0 +1,27 @@
+# dsh-memory-fortress bundle patch
+#
+# One package, three cooperating plugins:
+#   1. dsh-memory-evolve  — 5-track layered memory, self-evolution, skills,
+#                           todos, CLI dispatch (kimi/codex/grok/hermes), WebUI.
+#                           Zero runtime dependencies.
+#   2. graph-memory       — knowledge graph on better-sqlite3 with FTS5
+#                           full-text search (gm_status/stats/search/record).
+#   3. memory-status-pill — conversation-input status pill driven by the
+#                           ui_state switch (green/yellow/red/gray), plus
+#                           before-write snapshots and turn-end auto-extraction.
+#
+# The browser half rides the package's `dsh.client` manifest
+# (lib/client.js aggregates both client halves).
+- insert:
+    - id: dsh-memory-evolve
+      name: 'dsh-memory-fortress/memory-evolve'
+
+- insert:
+    - id: graph-memory
+      name: 'dsh-memory-fortress/graph-memory'
+      config:
+        dbPath: ~/.dsh/graph-memory/graph-memory.db
+
+- insert:
+    - id: memory-status-pill
+      name: 'dsh-memory-fortress/status-pill'

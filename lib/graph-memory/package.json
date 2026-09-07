@@ -1,0 +1,14 @@
+{
+  "name": "@local/graph-memory-rebuilt",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./host.js",
+  "dependencies": {
+    "better-sqlite3": "^13.0.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
