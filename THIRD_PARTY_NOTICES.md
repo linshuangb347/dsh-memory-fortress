@@ -35,6 +35,6 @@ Ownership map:
 ## Attribution requirement
 
 If you fork or redistribute this package, keep this notices file, the root
-`LICENSE` (linshaungb), and `lib/memory-evolve/LICENSE`
+`LICENSE` (linshuangb), and `lib/memory-evolve/LICENSE`
 (dsh-external) intact so the original dsh-memory-evolve attribution is
 preserved.
