@@ -38,7 +38,7 @@ pnpm add dsh-memory-fortress
 
 然后在 profile 的 `package.json` 的 `dsh.profile.bundles` 数组里加入 `"dsh-memory-fortress"`，重启 DSH 即可。
 
-> **依赖说明**：唯一运行时依赖是 `better-sqlite3`（知识图谱的存储引擎，含全平台预编译二进制，Windows/macOS/Linux 免编译）。
+> **依赖说明**：知识图谱优先使用 `better-sqlite3`（含全平台预编译二进制，Windows/macOS/Linux 免编译）；它不可用时自动回退到 DSH 运行时自带的 `node:sqlite`，两者都支持 FTS5，所以 `link:` 本地安装不装依赖也能直接用。数据库目录与表结构在首次打开时自动创建。
 
 ---
 

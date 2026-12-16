@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Memory Fortress for DeepSeek Harness: 5-track layered memory, self-evolution, knowledge graph (SQLite+FTS5), status pill. 本地记忆堡垒：五轨记忆·自我进化·知识图谱·状态灯。",
   "type": "module",
-  "main": "./lib/memory-evolve/lib/index.js",
+  "main": "./lib/index.js",
   "exports": {
-    ".": "./lib/memory-evolve/lib/index.js",
+    ".": "./lib/index.js",
     "./client": "./lib/client.js",
     "./memory-evolve": "./lib/memory-evolve/lib/index.js",
     "./memory-evolve/client": "./lib/memory-evolve/lib/client.js",
@@ -52,7 +52,7 @@
     },
     "client": {
       "inject": [
-        "@deepseek-ai/dsh-client-runtime"
+        "@deepseek-ai/dsh-client-ui-conversation"
       ],
       "platform": "web"
     }
